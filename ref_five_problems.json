@@ -1,0 +1,838 @@
+{
+  "results": {
+    "4_lawrence_0_103_103": {
+      "kind": "target",
+      "data": {
+        "mouth_p95_mm": 7.37007474899292,
+        "gesture_speed_dps": 22.68285159682553,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 1.0,
+        "blinks_per_min": 19.0,
+        "eye_std_deg": 0.5412331223487854,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": -0.23101407505449914
+      },
+      "original": {
+        "mouth_p95_mm": 9.488931655883789,
+        "gesture_speed_dps": 37.168771267797545,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 1.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step1000": {
+        "mouth_p95_mm": 8.764909744262695,
+        "gesture_speed_dps": 1.4932122442817428e-14,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 6.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step2000": {
+        "mouth_p95_mm": 7.593209743499756,
+        "gesture_speed_dps": 6.1470763592469435e-15,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 3.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step3000": {
+        "mouth_p95_mm": 9.051536560058594,
+        "gesture_speed_dps": 2.4588305436987774e-14,
+        "raises_per_min": 8.0,
+        "frowns_per_min": 8.0,
+        "blinks_per_min": 2.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step4000": {
+        "mouth_p95_mm": 8.812233924865723,
+        "gesture_speed_dps": 23.698126249816582,
+        "raises_per_min": 6.0,
+        "frowns_per_min": 11.0,
+        "blinks_per_min": 5.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step5000": {
+        "mouth_p95_mm": 8.844771385192871,
+        "gesture_speed_dps": 28.165713931273995,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 9.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step6000": {
+        "mouth_p95_mm": 8.829842567443848,
+        "gesture_speed_dps": 30.32418722641443,
+        "raises_per_min": 7.0,
+        "frowns_per_min": 8.0,
+        "blinks_per_min": 3.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "final": {
+        "mouth_p95_mm": 8.829842567443848,
+        "gesture_speed_dps": 30.32418722641443,
+        "raises_per_min": 7.0,
+        "frowns_per_min": 8.0,
+        "blinks_per_min": 3.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "full": {
+        "mouth_p95_mm": 8.844771385192871,
+        "gesture_speed_dps": 28.165713931273995,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 9.0,
+        "blinks_per_min": 8.0,
+        "eye_std_deg": 6.324160099029541,
+        "saccades_per_min": 68.0,
+        "eye_head_corr": -0.1546210289331083
+      }
+    },
+    "4_lawrence_0_111_111": {
+      "kind": "target",
+      "data": {
+        "mouth_p95_mm": 9.116225433349607,
+        "gesture_speed_dps": 27.617924175135286,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 4.0,
+        "blinks_per_min": 18.0,
+        "eye_std_deg": 0.4014470875263214,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": -0.006096229361756165
+      },
+      "original": {
+        "mouth_p95_mm": 9.06489391326904,
+        "gesture_speed_dps": 38.21814462498409,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 1.0,
+        "blinks_per_min": 1.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step1000": {
+        "mouth_p95_mm": 7.727283668518066,
+        "gesture_speed_dps": 6.1470763592469435e-15,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 4.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step2000": {
+        "mouth_p95_mm": 7.56891460418701,
+        "gesture_speed_dps": 1.2339620848645322e-14,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 4.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step3000": {
+        "mouth_p95_mm": 8.850819206237786,
+        "gesture_speed_dps": 12.03568379502964,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 6.0,
+        "blinks_per_min": 2.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step4000": {
+        "mouth_p95_mm": 8.484203147888177,
+        "gesture_speed_dps": 25.224945803459885,
+        "raises_per_min": 5.0,
+        "frowns_per_min": 14.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step5000": {
+        "mouth_p95_mm": 8.463694000244136,
+        "gesture_speed_dps": 36.02732102733991,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 14.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step6000": {
+        "mouth_p95_mm": 8.655877685546875,
+        "gesture_speed_dps": 26.4789885357947,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 14.0,
+        "blinks_per_min": 6.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "final": {
+        "mouth_p95_mm": 8.655877685546875,
+        "gesture_speed_dps": 26.4789885357947,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 14.0,
+        "blinks_per_min": 6.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "full": {
+        "mouth_p95_mm": 8.44794178009033,
+        "gesture_speed_dps": 36.02732102733991,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 8.0,
+        "blinks_per_min": 13.0,
+        "eye_std_deg": 6.713931560516357,
+        "saccades_per_min": 87.0,
+        "eye_head_corr": -0.165352309657378
+      }
+    },
+    "4_lawrence_0_1_1": {
+      "kind": "target",
+      "data": {
+        "mouth_p95_mm": 7.129114770889282,
+        "gesture_speed_dps": 35.632524968618085,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 6.0,
+        "blinks_per_min": 13.0,
+        "eye_std_deg": 0.45834383368492126,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.023940966233974046
+      },
+      "original": {
+        "mouth_p95_mm": 9.202341699600215,
+        "gesture_speed_dps": 38.1805776957962,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step1000": {
+        "mouth_p95_mm": 6.441567826271057,
+        "gesture_speed_dps": 1.1927080055488187e-14,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 1.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step2000": {
+        "mouth_p95_mm": 6.21179718971252,
+        "gesture_speed_dps": 6.1470763592469435e-15,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step3000": {
+        "mouth_p95_mm": 6.757436108589172,
+        "gesture_speed_dps": 13.896401288442142,
+        "raises_per_min": 5.0,
+        "frowns_per_min": 3.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step4000": {
+        "mouth_p95_mm": 6.759807062149047,
+        "gesture_speed_dps": 22.421611480455883,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 2.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step5000": {
+        "mouth_p95_mm": 6.659664154052733,
+        "gesture_speed_dps": 24.726023817251004,
+        "raises_per_min": 5.0,
+        "frowns_per_min": 4.0,
+        "blinks_per_min": 2.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step6000": {
+        "mouth_p95_mm": 6.629950332641598,
+        "gesture_speed_dps": 30.64977995717353,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 5.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "final": {
+        "mouth_p95_mm": 6.629950332641598,
+        "gesture_speed_dps": 30.64977995717353,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 5.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "full": {
+        "mouth_p95_mm": 6.621847343444823,
+        "gesture_speed_dps": 24.726023817251004,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 3.0,
+        "blinks_per_min": 11.0,
+        "eye_std_deg": 7.20065450668335,
+        "saccades_per_min": 74.0,
+        "eye_head_corr": -0.12384421197920566
+      }
+    },
+    "4_lawrence_0_2_2": {
+      "kind": "target",
+      "data": {
+        "mouth_p95_mm": 6.746546745300293,
+        "gesture_speed_dps": 31.952282746792037,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 4.0,
+        "blinks_per_min": 24.0,
+        "eye_std_deg": 0.32925140857696533,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": -0.06855497105220329
+      },
+      "original": {
+        "mouth_p95_mm": 9.067476272583008,
+        "gesture_speed_dps": 35.12904691125394,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step1000": {
+        "mouth_p95_mm": 6.5048112869262695,
+        "gesture_speed_dps": 1.1927080055488187e-14,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step2000": {
+        "mouth_p95_mm": 6.242652416229248,
+        "gesture_speed_dps": 1.1927080055488187e-14,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step3000": {
+        "mouth_p95_mm": 6.99622917175293,
+        "gesture_speed_dps": 19.97480203496974,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 3.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step4000": {
+        "mouth_p95_mm": 7.306915283203125,
+        "gesture_speed_dps": 23.941126196155547,
+        "raises_per_min": 6.0,
+        "frowns_per_min": 1.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step5000": {
+        "mouth_p95_mm": 6.806375503540039,
+        "gesture_speed_dps": 27.727602427254546,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 1.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step6000": {
+        "mouth_p95_mm": 6.9724860191345215,
+        "gesture_speed_dps": 30.457576061433958,
+        "raises_per_min": 5.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "final": {
+        "mouth_p95_mm": 6.9724860191345215,
+        "gesture_speed_dps": 30.457576061433958,
+        "raises_per_min": 5.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "full": {
+        "mouth_p95_mm": 6.7871222496032715,
+        "gesture_speed_dps": 27.727602427254546,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 1.0,
+        "blinks_per_min": 5.0,
+        "eye_std_deg": 6.995651721954346,
+        "saccades_per_min": 50.0,
+        "eye_head_corr": -0.1500459960050442
+      }
+    },
+    "1_wayne_0_103_103": {
+      "kind": "other",
+      "data": {
+        "mouth_p95_mm": 11.878843879699708,
+        "gesture_speed_dps": 19.320518293574846,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 2.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.3464316427707672,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": -0.04817611788159765
+      },
+      "original": {
+        "mouth_p95_mm": 8.799213218688966,
+        "gesture_speed_dps": 42.690097376680505,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 2.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step1000": {
+        "mouth_p95_mm": 8.783024215698244,
+        "gesture_speed_dps": 1.1927080055488187e-14,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 1.0,
+        "blinks_per_min": 1.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step2000": {
+        "mouth_p95_mm": 8.912246608734131,
+        "gesture_speed_dps": 2.998677262190449e-14,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 6.0,
+        "blinks_per_min": 1.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step3000": {
+        "mouth_p95_mm": 10.277900505065919,
+        "gesture_speed_dps": 15.910720563982458,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 7.0,
+        "blinks_per_min": 3.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step4000": {
+        "mouth_p95_mm": 9.904764938354495,
+        "gesture_speed_dps": 31.633916914173874,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 0.0,
+        "blinks_per_min": 7.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step5000": {
+        "mouth_p95_mm": 9.75558385848999,
+        "gesture_speed_dps": 33.97832434561871,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 6.0,
+        "blinks_per_min": 7.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step6000": {
+        "mouth_p95_mm": 9.270956134796142,
+        "gesture_speed_dps": 31.56961406477537,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 13.0,
+        "blinks_per_min": 8.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "final": {
+        "mouth_p95_mm": 9.270956134796142,
+        "gesture_speed_dps": 31.56961406477537,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 13.0,
+        "blinks_per_min": 8.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "full": {
+        "mouth_p95_mm": 9.75558385848999,
+        "gesture_speed_dps": 33.97832434561871,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 4.0,
+        "blinks_per_min": 17.0,
+        "eye_std_deg": 6.928175926208496,
+        "saccades_per_min": 84.0,
+        "eye_head_corr": -0.1776983572253683
+      }
+    },
+    "2_scott_0_103_103": {
+      "kind": "other",
+      "data": {
+        "mouth_p95_mm": 12.906700325012203,
+        "gesture_speed_dps": 39.03795678866429,
+        "raises_per_min": 6.345475910693302,
+        "frowns_per_min": 1.0575793184488835,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.585960328578949,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": -0.06949632270892875
+      },
+      "original": {
+        "mouth_p95_mm": 12.05497608184814,
+        "gesture_speed_dps": 41.09062885330188,
+        "raises_per_min": 1.0575793184488835,
+        "frowns_per_min": 1.0575793184488835,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step1000": {
+        "mouth_p95_mm": 10.434513282775878,
+        "gesture_speed_dps": 1.4908850069360234e-14,
+        "raises_per_min": 5.287896592244418,
+        "frowns_per_min": 9.518213866039952,
+        "blinks_per_min": 1.0575793184488835,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step2000": {
+        "mouth_p95_mm": 10.690744590759277,
+        "gesture_speed_dps": 1.4908850069360234e-14,
+        "raises_per_min": 5.287896592244418,
+        "frowns_per_min": 10.575793184488836,
+        "blinks_per_min": 1.0575793184488835,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step3000": {
+        "mouth_p95_mm": 11.603142166137696,
+        "gesture_speed_dps": 28.777840094735943,
+        "raises_per_min": 3.172737955346651,
+        "frowns_per_min": 3.172737955346651,
+        "blinks_per_min": 8.460634547591068,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step4000": {
+        "mouth_p95_mm": 11.369483184814452,
+        "gesture_speed_dps": 28.954738274179668,
+        "raises_per_min": 2.115158636897767,
+        "frowns_per_min": 2.115158636897767,
+        "blinks_per_min": 7.403055229142185,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step5000": {
+        "mouth_p95_mm": 11.460143852233886,
+        "gesture_speed_dps": 33.53559245421746,
+        "raises_per_min": 5.287896592244418,
+        "frowns_per_min": 3.172737955346651,
+        "blinks_per_min": 4.230317273795534,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step6000": {
+        "mouth_p95_mm": 11.09113368988037,
+        "gesture_speed_dps": 38.05934304472187,
+        "raises_per_min": 2.115158636897767,
+        "frowns_per_min": 3.172737955346651,
+        "blinks_per_min": 8.460634547591068,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "final": {
+        "mouth_p95_mm": 11.09113368988037,
+        "gesture_speed_dps": 38.05934304472187,
+        "raises_per_min": 2.115158636897767,
+        "frowns_per_min": 3.172737955346651,
+        "blinks_per_min": 8.460634547591068,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "full": {
+        "mouth_p95_mm": 11.460143852233886,
+        "gesture_speed_dps": 33.53559245421746,
+        "raises_per_min": 3.172737955346651,
+        "frowns_per_min": 4.230317273795534,
+        "blinks_per_min": 12.690951821386603,
+        "eye_std_deg": 7.2283034324646,
+        "saccades_per_min": 78.26086956521739,
+        "eye_head_corr": -0.15414297017876388
+      }
+    },
+    "3_solomon_0_103_103": {
+      "kind": "other",
+      "data": {
+        "mouth_p95_mm": 7.110498046875,
+        "gesture_speed_dps": 12.575889507877129,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 3.0,
+        "blinks_per_min": 3.0,
+        "eye_std_deg": 0.4189413785934448,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": -0.19303357561719908
+      },
+      "original": {
+        "mouth_p95_mm": 9.685113430023183,
+        "gesture_speed_dps": 40.25748776171098,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 3.0,
+        "blinks_per_min": 2.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step1000": {
+        "mouth_p95_mm": 8.580939292907715,
+        "gesture_speed_dps": 1.4932122442817428e-14,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 1.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step2000": {
+        "mouth_p95_mm": 8.212101364135737,
+        "gesture_speed_dps": 1.8853299813497863e-14,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 5.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step3000": {
+        "mouth_p95_mm": 8.888453102111812,
+        "gesture_speed_dps": 1.3785037725429909e-14,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 10.0,
+        "blinks_per_min": 4.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step4000": {
+        "mouth_p95_mm": 8.931035804748534,
+        "gesture_speed_dps": 7.185028961530992,
+        "raises_per_min": 5.0,
+        "frowns_per_min": 9.0,
+        "blinks_per_min": 6.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step5000": {
+        "mouth_p95_mm": 8.501745319366453,
+        "gesture_speed_dps": 18.976638275064758,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 7.0,
+        "blinks_per_min": 5.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step6000": {
+        "mouth_p95_mm": 8.817541027069092,
+        "gesture_speed_dps": 19.5558545878205,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 10.0,
+        "blinks_per_min": 8.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "final": {
+        "mouth_p95_mm": 8.817541027069092,
+        "gesture_speed_dps": 19.5558545878205,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 10.0,
+        "blinks_per_min": 8.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "full": {
+        "mouth_p95_mm": 8.49513463973999,
+        "gesture_speed_dps": 18.976638275064758,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 7.0,
+        "blinks_per_min": 12.0,
+        "eye_std_deg": 6.6845221519470215,
+        "saccades_per_min": 74.0,
+        "eye_head_corr": -0.24184329028699436
+      }
+    },
+    "5_stewart_0_103_103": {
+      "kind": "other",
+      "data": {
+        "mouth_p95_mm": 8.944507598876953,
+        "gesture_speed_dps": 14.704295573168487,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 10.0,
+        "blinks_per_min": 2.0,
+        "eye_std_deg": 0.5053510069847107,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": -0.02633667132812218
+      },
+      "original": {
+        "mouth_p95_mm": 10.389025211334229,
+        "gesture_speed_dps": 36.80022847467248,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 2.0,
+        "blinks_per_min": 1.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step1000": {
+        "mouth_p95_mm": 8.839483737945557,
+        "gesture_speed_dps": 2.998677262190449e-14,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 5.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step2000": {
+        "mouth_p95_mm": 8.657073020935059,
+        "gesture_speed_dps": 2.998677262190449e-14,
+        "raises_per_min": 0.0,
+        "frowns_per_min": 6.0,
+        "blinks_per_min": 0.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step3000": {
+        "mouth_p95_mm": 9.3647780418396,
+        "gesture_speed_dps": 22.999030354230253,
+        "raises_per_min": 4.0,
+        "frowns_per_min": 10.0,
+        "blinks_per_min": 5.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step4000": {
+        "mouth_p95_mm": 9.293621063232422,
+        "gesture_speed_dps": 22.07199561603984,
+        "raises_per_min": 2.0,
+        "frowns_per_min": 11.0,
+        "blinks_per_min": 5.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step5000": {
+        "mouth_p95_mm": 8.956061840057373,
+        "gesture_speed_dps": 26.913929045289546,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 8.0,
+        "blinks_per_min": 3.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "step6000": {
+        "mouth_p95_mm": 8.917072296142578,
+        "gesture_speed_dps": 37.829372968106604,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 8.0,
+        "blinks_per_min": 5.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "final": {
+        "mouth_p95_mm": 8.917072296142578,
+        "gesture_speed_dps": 37.829372968106604,
+        "raises_per_min": 1.0,
+        "frowns_per_min": 8.0,
+        "blinks_per_min": 5.0,
+        "eye_std_deg": 0.0,
+        "saccades_per_min": 0.0,
+        "eye_head_corr": 0.0
+      },
+      "full": {
+        "mouth_p95_mm": 8.903211116790771,
+        "gesture_speed_dps": 26.913929045289546,
+        "raises_per_min": 3.0,
+        "frowns_per_min": 8.0,
+        "blinks_per_min": 20.0,
+        "eye_std_deg": 6.786118030548096,
+        "saccades_per_min": 75.0,
+        "eye_head_corr": -0.29717455882208904
+      }
+    }
+  },
+  "scores": {
+    "step1000": 0.512,
+    "step2000": 0.51,
+    "step3000": 0.342,
+    "step4000": 0.44,
+    "step5000": 0.223,
+    "step6000": 0.269,
+    "final": 0.269
+  },
+  "best": "step5000"
+}
